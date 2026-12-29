@@ -3,7 +3,7 @@ Personal portfolio site of Malik Ali Hassan, a final-year Software Engineering s
 Live site: https://malik-ali777.github.io/personal-portfolio/
 ## What's on it
 - About, experience (Texense and WebEra Solutions internships) and education
-- Projects: Nexora AI (final-year multi-agent platform), Bijli Check, EventHive AI, Nexora Digital, StreamBox and Thread Pool Simulation
+- Projects: SupportDesk AI, Nexora AI (final-year project, in progress), EventHive AI, Bijli Check, TalentLens, E-Book App, StreamBox, Nexora Digital, JwtRoleAPI and Thread Pool Simulation
 - Skills, certifications and contact links
 - Downloadable CV (Full-Stack)
 ## Tech
